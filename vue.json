@@ -7,7 +7,7 @@
       "</script>",
       "",
       "<template>",
-      "",
+      " $1",
       "</template>",
       "",
       "<style scoped>",
@@ -16,21 +16,15 @@
     ],
     "description": "Structure de base Vue"
   },
-   "Vue Ref": {
+  "Vue Ref": {
     "prefix": "vref",
-    "body": [
-      "const ${1:count} = ref(${2:0})"
-    ],
+    "body": ["const ${1:count} = ref(${2:0})"],
     "description": "Créer une variable réactive avec ref"
   },
 
   "Vue Reactive": {
     "prefix": "vreactive",
-    "body": [
-      "const ${1:user} = reactive({",
-      "  ${2:name}: '${3:John}',",
-      "})"
-    ],
+    "body": ["const ${1:user} = reactive({", "  ${2:name}: '${3:John}',", "})"],
     "description": "Créer un objet réactif"
   },
 
@@ -46,21 +40,13 @@
 
   "Vue Watch": {
     "prefix": "vwatch",
-    "body": [
-      "watch(${1:variable}, (newValue, oldValue) => {",
-      "  $2",
-      "})"
-    ],
+    "body": ["watch(${1:variable}, (newValue, oldValue) => {", "  $2", "})"],
     "description": "Surveiller une variable"
   },
 
   "Vue OnMounted": {
     "prefix": "vonmounted",
-    "body": [
-      "onMounted(() => {",
-      "  $1",
-      "})"
-    ],
+    "body": ["onMounted(() => {", "  $1", "})"],
     "description": "Hook onMounted"
   },
 
@@ -89,21 +75,15 @@
 
   "Vue Import": {
     "prefix": "vimport",
-    "body": [
-      "import { ${1:ref} } from 'vue'"
-    ],
+    "body": ["import { ${1:ref} } from 'vue'"],
     "description": "Importer depuis Vue"
   },
 
   // Snippets TEMPLATE
-  
+
   "Vue v-if": {
     "prefix": "vif",
-    "body": [
-      "<div v-if=\"${1:condition}\">",
-      "  $2",
-      "</div>"
-    ],
+    "body": ["<div v-if=\"${1:condition}\">", "  $2", "</div>"],
     "description": "Condition v-if"
   },
 
@@ -119,25 +99,19 @@
 
   "Vue v-model": {
     "prefix": "vmodel",
-    "body": [
-      "<input v-model=\"${1:value}\" type=\"${2:text}\" />"
-    ],
+    "body": ["<input v-model=\"${1:value}\" type=\"${2:text}\" />"],
     "description": "Liaison bidirectionnelle"
   },
 
   "Vue Click": {
     "prefix": "vclick",
-    "body": [
-      "@click=\"${1:handleClick}\""
-    ],
+    "body": ["@click=\"${1:handleClick}\""],
     "description": "Événement click"
   },
 
   "Vue Bind": {
     "prefix": "vbind",
-    "body": [
-      ":${1:class}=\"${2:value}\""
-    ],
+    "body": [":${1:class}=\"${2:value}\""],
     "description": "Binding dynamique"
   }
 }
