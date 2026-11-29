@@ -1,0 +1,143 @@
+{
+  "Vue component": {
+    "prefix": "vbase",
+    "body": [
+      "<script setup>",
+      "",
+      "</script>",
+      "",
+      "<template>",
+      "",
+      "</template>",
+      "",
+      "<style scoped>",
+      "",
+      "</style>"
+    ],
+    "description": "Structure de base Vue"
+  },
+   "Vue Ref": {
+    "prefix": "vref",
+    "body": [
+      "const ${1:count} = ref(${2:0})"
+    ],
+    "description": "Créer une variable réactive avec ref"
+  },
+
+  "Vue Reactive": {
+    "prefix": "vreactive",
+    "body": [
+      "const ${1:user} = reactive({",
+      "  ${2:name}: '${3:John}',",
+      "})"
+    ],
+    "description": "Créer un objet réactif"
+  },
+
+  "Vue Computed": {
+    "prefix": "vcomputed",
+    "body": [
+      "const ${1:result} = computed(() => {",
+      "  return ${2:value}",
+      "})"
+    ],
+    "description": "Créer une propriété calculée"
+  },
+
+  "Vue Watch": {
+    "prefix": "vwatch",
+    "body": [
+      "watch(${1:variable}, (newValue, oldValue) => {",
+      "  $2",
+      "})"
+    ],
+    "description": "Surveiller une variable"
+  },
+
+  "Vue OnMounted": {
+    "prefix": "vonmounted",
+    "body": [
+      "onMounted(() => {",
+      "  $1",
+      "})"
+    ],
+    "description": "Hook onMounted"
+  },
+
+  "Vue Props": {
+    "prefix": "vprops",
+    "body": [
+      "const props = defineProps({",
+      "  ${1:title}: {",
+      "    type: String,",
+      "    required: ${2:true}",
+      "  }",
+      "})"
+    ],
+    "description": "Définir les props"
+  },
+
+  "Vue Emit": {
+    "prefix": "vemit",
+    "body": [
+      "const emit = defineEmits(['${1:submit}'])",
+      "",
+      "emit('${1:submit}', ${2:data})"
+    ],
+    "description": "Déclarer et envoyer un événement"
+  },
+
+  "Vue Import": {
+    "prefix": "vimport",
+    "body": [
+      "import { ${1:ref} } from 'vue'"
+    ],
+    "description": "Importer depuis Vue"
+  },
+
+  // Snippets TEMPLATE
+  
+  "Vue v-if": {
+    "prefix": "vif",
+    "body": [
+      "<div v-if=\"${1:condition}\">",
+      "  $2",
+      "</div>"
+    ],
+    "description": "Condition v-if"
+  },
+
+  "Vue v-for": {
+    "prefix": "vfor",
+    "body": [
+      "<div v-for=\"${1:item} in ${2:items}\" :key=\"${1:item}.id\">",
+      "  {{ ${1:item} }}",
+      "</div>"
+    ],
+    "description": "Boucle v-for"
+  },
+
+  "Vue v-model": {
+    "prefix": "vmodel",
+    "body": [
+      "<input v-model=\"${1:value}\" type=\"${2:text}\" />"
+    ],
+    "description": "Liaison bidirectionnelle"
+  },
+
+  "Vue Click": {
+    "prefix": "vclick",
+    "body": [
+      "@click=\"${1:handleClick}\""
+    ],
+    "description": "Événement click"
+  },
+
+  "Vue Bind": {
+    "prefix": "vbind",
+    "body": [
+      ":${1:class}=\"${2:value}\""
+    ],
+    "description": "Binding dynamique"
+  }
+}
